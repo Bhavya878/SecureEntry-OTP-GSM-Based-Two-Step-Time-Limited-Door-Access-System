@@ -128,20 +128,6 @@ The system architecture consists of the following modules:
 | ⚡ Flash Magic | Microcontroller programming |
 | 🔄 UART Communication | Serial communication with GSM |
 
-## 🔄 Working Principle
-
-The system operates through the following sequence:
-
-1. ⚡ **System Initialization:** The microcontroller initializes all interfaced peripherals.
-2. 🚪 **Access Request:** The user initiates a door access request.
-3. 🔑 **OTP Generation:** The system generates a One-Time Password.
-4. 📩 **OTP Transmission:** The GSM module sends the OTP to the registered mobile number.
-5. 📲 **User Authentication:** The user receives the OTP and enters it through the keypad.
-6. 🔍 **OTP Verification:** The microcontroller verifies the entered OTP.
-7. ⏱️ **Time Validation:** The RTC is used to check whether the OTP is within its validity period.
-8. ✅ **Access Granted:** If the OTP is correct and valid, the door is unlocked.
-9. ❌ **Access Denied:** If the OTP is incorrect or expired, the door remains locked.
-
 ## ✨ Features
 
 - 🔐 GSM-based OTP authentication.
