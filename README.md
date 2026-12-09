@@ -38,6 +38,84 @@ The system integrates a microcontroller, GSM module, LCD display, keypad, Real-T
 ## 🏗️ Block Diagram
 ![Block Diagram](./Block_diagram-system.png)
 
+1. LPC2148 ARM7 Microcontroller
+
+Acts as the main controller of the entire system.
+
+Receives input from the keypad and external interrupt switch.
+
+Processes user authentication and OTP verification.
+
+Communicates with GSM, RTC, EEPROM, and LCD.
+
+Controls the DC motor through the L293D motor driver.
+
+2. 4×4 Matrix Keypad
+
+Used to enter the password and OTP.
+
+Allows users to provide input to the system.
+
+Supports options such as Enter, Clear, and Backspace.
+
+3. External Interrupt Switch
+
+Connected to the EINT1 pin of the LPC2148.
+
+Generates an external interrupt when the switch is pressed.
+
+Used to trigger the assigned interrupt operation.
+
+4. Real-Time Clock (RTC)
+
+Maintains the current date and time.
+
+Provides time information to the microcontroller.
+
+Helps manage time-related operations.
+
+5. LCD Display
+
+Displays system messages and instructions.
+
+Shows password and OTP entry status.
+
+Displays door opening and closing status.
+
+Provides feedback to the user.
+
+6. GSM Module (A7662)
+
+Communicates with the mobile phone through the GSM network.
+
+Sends and receives information using UART communication.
+
+Supports mobile-based communication for the access control system.
+
+7. EEPROM (AT25LC512)
+
+Stores important system data permanently.
+
+Retains stored information even when power is OFF.
+
+Communicates with the LPC2148 using SPI protocol.
+
+8. L293D Motor Driver
+
+Acts as an interface between the microcontroller and DC motor.
+
+Controls the direction of motor rotation.
+
+Receives control signals from the LPC2148.
+
+9. DC Motor
+
+Performs the actual door opening and closing operation.
+
+Rotates in forward and reverse directions based on motor driver signals.
+
+Stops after the required door operation is completed.
+
 ## ⚙️ System Architecture
 
 The system architecture consists of the following modules:
