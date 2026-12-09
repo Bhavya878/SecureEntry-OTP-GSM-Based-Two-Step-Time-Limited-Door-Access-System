@@ -38,55 +38,60 @@ The system integrates a microcontroller, GSM module, LCD display, keypad, Real-T
 ## 🏗️ Block Diagram
 ![Block Diagram](./Block_diagram-system.png)
 
-## Hardware Components Description
-
 **1. LPC2148 ARM7 Microcontroller**
 
--Acts as the main controller of the entire system.
-
--Receives input from the keypad and external interrupt switch.
-
--Processes user authentication and OTP verification.
-
--Communicates with GSM, RTC, EEPROM, and LCD.
-
--Controls the DC motor through the L293D motor driver.
+- Acts as the main controller of the system.
+- Processes user inputs and manages authentication.
+- Controls the LCD, GSM module, EEPROM, and door motor.
 
 **2. 4×4 Matrix Keypad**
 
--Used to enter the password and OTP.
-
--Allows users to provide input to the system.
-
--Supports options such as Enter, Clear, and Backspace.
+- Used to enter passwords and OTPs.
+- Allows users to select menu options.
+- Supports Enter, Clear, and Backspace operations.
 
 **3. External Interrupt Switch (EINT1)**
 
-Connected to the EINT1 pin of the LPC2148 microcontroller. It generates an external interrupt when pressed to trigger the assigned system operation.
+- Connected to the EINT1 pin of the LPC2148.
+- Generates an external interrupt when pressed.
+- Triggers the assigned system operation.
 
 **4. RTC (Real-Time Clock)**
 
-Maintains the current date and time. It provides accurate time information for time-based operations in the system.
-
+- Maintains the current date and time.
+- Provides accurate time information.
+- Supports time-based system operations.
+  
 **5. LCD Display**
 
-Displays system messages, authentication status, user instructions, and door operation status such as opening and closing.
-
+- Displays system messages and instructions.
+- Shows authentication status.
+- Displays door opening and closing status.
+  
 **6. GSM Module (A7662)**
 
-Provides wireless communication through the GSM network. It communicates with the microcontroller through UART for sending and receiving messages.
+- Provides wireless communication.
+- Communicates with the microcontroller through UART.
+- Supports sending and receiving messages.
 
 **7. EEPROM (AT25LC512)**
 
-Provides non-volatile memory storage for important system data. It communicates with the LPC2148 microcontroller using the SPI protocol.
-
+- Stores important system data permanently.
+- Retains stored data even when power is OFF.
+- Communicates with the microcontroller using SPI.
+  
 **8. L293D Motor Driver**
 
-Acts as an interface between the microcontroller and the DC motor. It controls the direction of motor rotation based on the control signals received from the LPC2148.
+- Acts as an interface between the microcontroller and DC motor.
+- Controls the direction of motor rotation.
+- Receives control signals from the LPC2148.
 
 **9. DC Motor**
 
-Performs the physical door opening and closing operations based on the control signals provided through the L293D motor driver.
+- Performs the physical door opening operation.
+- Closes the door based on control signals.
+- Operates through the L293D motor driver.
+  
 ## ⚙️ System Architecture
 
 The system architecture consists of the following modules:
