@@ -3,7 +3,7 @@
 
 #include "types.h"
 
-void Switch_Init(void);
-u8 Switch_Read(void);
+void Switch_Init(void);  // Function prototype to initialize the switch input configuration.
+u8 Switch_Read(void);   // Function prototype to read the switch pin state (HIGH or LOW).
 
 #endif
